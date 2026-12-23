@@ -1,64 +1,103 @@
-<h1 align="center">Hey, I'm Sergiu 👋</h1>
+<img src="./assets/header.svg" width="100%" alt="Sergiu Lefter — Software Engineer · Mobile &amp; Web" />
 
 <p align="center">
-  Software Engineer | Mobile & Web
+  <a href="https://sergiulefter.com/"><img src="./assets/portfolio.svg" width="114" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sergiulefter/"><img src="./assets/linkedin.svg" width="112" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sergiulefter/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>&nbsp;<a href="https://sergiulefter.com"><img src="https://img.shields.io/badge/Portfolio-sergiulefter.com-1F2937?style=flat&logo=safari&logoColor=white" alt="Visit My Portfolio" /></a>
-</p>
+## 👨‍💻 About me
 
-## 👨‍💻 About Me
+- 📱 I build iOS and Android apps at **[SeaCortex](https://seacortex.com/)** in Bucharest using **React Native, Expo and TypeScript**.
+- 🎓 I study **Computer Engineering** at Politehnica University of Bucharest, specializing in IoT.
+- ⚡ I'm particularly interested in performance, security and developer experience.
 
-- 💼 Software Engineer at [SeaCortex](https://seacortex.com), primarily building mobile applications with **React Native, Expo, and TypeScript**
-- 🎓 Studying **Computer Engineering** at **Politehnica University of Bucharest**
-- 📱 Focused on building reliable mobile applications, with attention to performance, user experience, and backend integration
-- 🛠️ Comfortable working across mobile, web, backend services, and deployment
+## 🚀 Featured projects
 
-## 🛠️ Tech Stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/emu8086-web.svg" width="42" alt="" /><br>
+      <p><strong>emu8086-web</strong></p>
+      <p>I built a browser-based 8086 emulator so my classmates could run assembly programs without installing Windows software.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/global-connect.png" width="42" alt="" /><br>
+      <p><strong>Global Connect</strong></p>
+      <p>At HACKSTAGE 2026, I built the ranking engine for a tool that helps festival teams find artists.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/sergiulefter/emu8086-web"><img src="./assets/github.svg" width="108" alt="Source Code" /></a>
+      <a href="https://emu8086.sergiulefter.com/"><img src="./assets/globe.svg" width="76" alt="Live app" /></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/sergiulefter/global-connect"><img src="./assets/github.svg" width="108" alt="Source Code" /></a>
+      <a href="https://globalconnect.sergiulefter.com/app"><img src="./assets/globe.svg" width="76" alt="Live app" /></a>
+    </td>
+  </tr>
+</table>
 
-**Mobile Development**
+## 🛠️ Tech stack
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white)
+**Mobile**<br>
+<img src="./assets/react-native.svg" alt="React Native" />
+<img src="./assets/expo.svg" alt="Expo" />
+<img src="./assets/reanimated.svg" alt="Reanimated" />
+<img src="./assets/flutter.svg" alt="Flutter" />
+<img src="./assets/mapbox.svg" alt="Mapbox" />
+<img src="./assets/revenuecat.svg" alt="RevenueCat" />
+<br>
+<img src="./assets/eas.svg" alt="EAS" />
+<img src="./assets/testflight.svg" alt="TestFlight" />
+<img src="./assets/appstore.svg" alt="App Store Connect" />
+<img src="./assets/googleplay.svg" alt="Google Play Console" />
 
-**Web Development**
+**Languages & frontend**<br>
+<img src="./assets/typescript.svg" alt="TypeScript" />
+<img src="./assets/javascript.svg" alt="JavaScript" />
+<img src="./assets/python.svg" alt="Python" />
+<img src="./assets/dart.svg" alt="Dart" />
+<img src="./assets/java.svg" alt="Java" />
+<img src="./assets/cplusplus.svg" alt="C++" />
+<img src="./assets/c.svg" alt="C" />
+<br>
+<img src="./assets/react.svg" alt="React" />
+<img src="./assets/nextdotjs.svg" alt="Next.js" />
+<img src="./assets/astro.svg" alt="Astro" />
+<img src="./assets/tailwindcss.svg" alt="Tailwind CSS" />
+<img src="./assets/payloadcms.svg" alt="Payload CMS" />
+<img src="./assets/vite.svg" alt="Vite" />
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+**Backend, data & AI**<br>
+<img src="./assets/nodedotjs.svg" alt="Node.js" />
+<img src="./assets/express.svg" alt="Express.js" />
+<img src="./assets/django.svg" alt="Django" />
+<img src="./assets/rest.svg" alt="REST APIs" />
+<img src="./assets/llm.svg" alt="LLM APIs" />
+<img src="./assets/rag.svg" alt="RAG" />
+<img src="./assets/streaming.svg" alt="Streaming responses" />
+<br>
+<img src="./assets/postgresql.svg" alt="PostgreSQL" />
+<img src="./assets/drizzle.svg" alt="Drizzle ORM" />
+<img src="./assets/sqlite.svg" alt="SQLite" />
+<img src="./assets/mongodb.svg" alt="MongoDB" />
+<img src="./assets/supabase.svg" alt="Supabase" />
+<img src="./assets/firebase.svg" alt="Firebase" />
 
-**Backend & Data**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Services & Platforms**
-
-![RevenueCat](https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square&logo=revenuecat&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-**Infrastructure & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+**Tools & services**<br>
+<img src="./assets/git.svg" alt="Git" />
+<img src="./assets/githubactions.svg" alt="GitHub Actions" />
+<img src="./assets/docker.svg" alt="Docker" />
+<img src="./assets/linux.svg" alt="Linux" />
+<img src="./assets/vitest.svg" alt="Vitest" />
+<img src="./assets/playwright.svg" alt="Playwright" />
+<img src="./assets/figma.svg" alt="Figma" />
+<br>
+<img src="./assets/cloudflare.svg" alt="Cloudflare" />
+<img src="./assets/vercel.svg" alt="Vercel" />
+<img src="./assets/render.svg" alt="Render" />
+<img src="./assets/hostinger.svg" alt="Hostinger" />
+<img src="./assets/googlecloud.svg" alt="Google Cloud Console" />
+<img src="./assets/posthog.svg" alt="PostHog" />
+<img src="./assets/resend.svg" alt="Resend" />
