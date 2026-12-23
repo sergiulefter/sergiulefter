@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="31" viewBox="0 -5 77 31" role="img">
+  <title>Flutter</title>
+  <rect width="77" height="26" rx="5" fill="#095e92"/>
+  <path fill="#ffffff" transform="translate(8 5.5) scale(.625)" d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/>
+  <text x="29" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f9fbff">Flutter</text>
+</svg>

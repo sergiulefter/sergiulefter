@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="31" viewBox="0 -5 67 31" role="img">
+  <title>RAG</title>
+  <rect width="67" height="26" rx="5" fill="#4a4079"/>
+  <path fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 5.5) scale(.625)" d="M10.5 15.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z M14.2 14.2 19 19 M4 4.5h3 M4 19.5h3"/>
+  <text x="29" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f9fbff">RAG</text>
+</svg>

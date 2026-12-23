@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="31" viewBox="0 -5 103 31" role="img">
+  <title>REST APIs</title>
+  <rect width="103" height="26" rx="5" fill="#205b75"/>
+  <path fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 5.5) scale(.625)" d="M8 5H5v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5h3M16 5h3v5a2 2 0 0 0 2 2 2 2 0 0 0-2 2v5h-3M10 15l4-6"/>
+  <text x="29" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f9fbff">REST APIs</text>
+</svg>

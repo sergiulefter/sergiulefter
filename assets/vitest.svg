@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="31" viewBox="0 -5 73 31" role="img">
+  <title>Vitest</title>
+  <rect width="73" height="26" rx="5" fill="#375523"/>
+  <path fill="#ffffff" transform="translate(8 5.5) scale(.625)" d="M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z"/>
+  <text x="29" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f9fbff">Vitest</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="31" viewBox="0 -5 84 31" role="img">
+  <title>Resend</title>
+  <rect width="84" height="26" rx="5" fill="#212229"/>
+  <path fill="#ffffff" transform="translate(8 5.5) scale(.625)" d="M14.679 0c4.648 0 7.413 2.765 7.413 6.434s-2.765 6.434-7.413 6.434H12.33L24 24h-8.245l-8.88-8.44c-.636-.588-.93-1.273-.93-1.86 0-.831.587-1.565 1.713-1.883l4.574-1.224c1.737-.465 2.936-1.81 2.936-3.572 0-2.153-1.761-3.4-3.939-3.4H0V0z"/>
+  <text x="29" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f9fbff">Resend</text>
+</svg>

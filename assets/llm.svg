@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="31" viewBox="0 -5 95 31" role="img">
+  <title>LLM APIs</title>
+  <rect width="95" height="26" rx="5" fill="#564089"/>
+  <path fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 5.5) scale(.625)" d="M5.5 7h13 M5.5 12h13 M5.5 17h7.5 M17 15.5l2 1.5-2 1.5"/>
+  <text x="29" y="17.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f9fbff">LLM APIs</text>
+</svg>
