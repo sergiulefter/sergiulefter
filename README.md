@@ -1,8 +1,8 @@
 <img src="./assets/header.svg" width="100%" alt="Sergiu Lefter — Software Engineer · Mobile &amp; Web" />
 
 <p align="center">
-  <a href="https://sergiulefter.com/"><img src="./assets/portfolio.svg" width="114" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sergiulefter/"><img src="./assets/linkedin.svg" width="112" alt="LinkedIn" /></a>
+  <a href="https://sergiulefter.com/"><img src="./assets/portfolio.svg" width="100" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sergiulefter/"><img src="./assets/linkedin.svg" width="100" alt="LinkedIn" /></a>
 </p>
 
 ## 👨‍💻 About me
@@ -47,7 +47,6 @@
 <img src="./assets/flutter.svg" alt="Flutter" />
 <img src="./assets/mapbox.svg" alt="Mapbox" />
 <img src="./assets/revenuecat.svg" alt="RevenueCat" />
-<br>
 <img src="./assets/eas.svg" alt="EAS" />
 <img src="./assets/testflight.svg" alt="TestFlight" />
 <img src="./assets/appstore.svg" alt="App Store Connect" />
@@ -61,7 +60,6 @@
 <img src="./assets/java.svg" alt="Java" />
 <img src="./assets/cplusplus.svg" alt="C++" />
 <img src="./assets/c.svg" alt="C" />
-<br>
 <img src="./assets/react.svg" alt="React" />
 <img src="./assets/nextdotjs.svg" alt="Next.js" />
 <img src="./assets/astro.svg" alt="Astro" />
@@ -77,7 +75,6 @@
 <img src="./assets/llm.svg" alt="LLM APIs" />
 <img src="./assets/rag.svg" alt="RAG" />
 <img src="./assets/streaming.svg" alt="Streaming responses" />
-<br>
 <img src="./assets/postgresql.svg" alt="PostgreSQL" />
 <img src="./assets/drizzle.svg" alt="Drizzle ORM" />
 <img src="./assets/sqlite.svg" alt="SQLite" />
@@ -93,7 +90,6 @@
 <img src="./assets/vitest.svg" alt="Vitest" />
 <img src="./assets/playwright.svg" alt="Playwright" />
 <img src="./assets/figma.svg" alt="Figma" />
-<br>
 <img src="./assets/cloudflare.svg" alt="Cloudflare" />
 <img src="./assets/vercel.svg" alt="Vercel" />
 <img src="./assets/render.svg" alt="Render" />
